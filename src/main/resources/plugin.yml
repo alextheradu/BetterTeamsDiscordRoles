@@ -1,0 +1,7 @@
+name: BetterTeamsDiscordRoles
+main: dev.alexradu.teamroles.TeamRolesPlugin
+version: 1.0.0
+api-version: '1.21'
+author: Alex Radu
+description: Auto-creates a color-matched Discord role for every BetterTeams team via DiscordSRV.
+depend: [DiscordSRV, BetterTeams]

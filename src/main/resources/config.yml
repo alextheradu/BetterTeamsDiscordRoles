@@ -1,0 +1,24 @@
+# BetterTeamsDiscordRoles configuration
+
+role:
+  # %team% is replaced with the team's name
+  name-format: "Team %team%"
+  # Show role members separately in the member list
+  hoist: false
+  # Allow @mentioning the role
+  mentionable: false
+
+placement:
+  # An existing Discord role to anchor new team roles around.
+  # Accepts a role NAME (case-insensitive) or a role ID.
+  # Leave empty ("") to just let roles sit at the bottom of the list.
+  anchor-role: "Foundation"
+  # ABOVE = team roles are placed directly above the anchor role
+  # BELOW = team roles are placed directly below the anchor role
+  position: BELOW
+
+# What happens to the Discord role when a team is disbanded: DELETE or KEEP
+on-disband: DELETE
+
+# On startup, create/repair roles for teams that already exist
+sync-on-startup: true
